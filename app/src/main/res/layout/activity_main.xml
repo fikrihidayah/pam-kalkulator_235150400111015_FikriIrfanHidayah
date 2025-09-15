@@ -6,7 +6,6 @@
     android:background="@android:color/black"
     android:padding="16dp">
 
-    <!-- Tampilan hasil -->
     <TextView
         android:id="@+id/txtHasil"
         android:layout_width="match_parent"
@@ -18,14 +17,12 @@
         android:textColor="@android:color/white"
         android:padding="16dp" />
 
-    <!-- Tombol kalkulator -->
     <TableLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:stretchColumns="0,1,2,3"
         android:layout_marginTop="16dp">
 
-        <!-- Baris 1 -->
         <TableRow>
             <Button android:id="@+id/btn7" style="@style/CalcButton" android:text="7"/>
             <Button android:id="@+id/btn8" style="@style/CalcButton" android:text="8"/>
@@ -33,7 +30,6 @@
             <Button android:id="@+id/btnBagi" style="@style/CalcButtonOp" android:text="÷"/>
         </TableRow>
 
-        <!-- Baris 2 -->
         <TableRow>
             <Button android:id="@+id/btn4" style="@style/CalcButton" android:text="4"/>
             <Button android:id="@+id/btn5" style="@style/CalcButton" android:text="5"/>
@@ -41,7 +37,6 @@
             <Button android:id="@+id/btnKali" style="@style/CalcButtonOp" android:text="×"/>
         </TableRow>
 
-        <!-- Baris 3 -->
         <TableRow>
             <Button android:id="@+id/btn1" style="@style/CalcButton" android:text="1"/>
             <Button android:id="@+id/btn2" style="@style/CalcButton" android:text="2"/>
@@ -49,7 +44,6 @@
             <Button android:id="@+id/btnKurang" style="@style/CalcButtonOp" android:text="-"/>
         </TableRow>
 
-        <!-- Baris 4 -->
         <TableRow>
             <Button android:id="@+id/btn0" style="@style/CalcButton" android:text="0"/>
             <Button android:id="@+id/btnDot" style="@style/CalcButton" android:text="."/>
@@ -57,7 +51,6 @@
             <Button android:id="@+id/btnTambah" style="@style/CalcButtonOp" android:text="+"/>
         </TableRow>
 
-        <!-- Baris 5 -->
         <TableRow>
             <Button
                 android:id="@+id/btnEquals"
